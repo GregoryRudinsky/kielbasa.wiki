@@ -1,6 +1,6 @@
 # Kielbasa
 * [Home][home]
-* [One][one]
+* [One][One]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
