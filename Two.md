@@ -1,16 +1,4 @@
----
-title: Nextcloud-NotFoundException
-date: 2024-01-23 20:55:00 +0500
-categories:
-  - nextcloud
-  - logs
-  - errors
-tags:
-  - dumb
-  - unraid
-  - occ
----
-## Nextcloud Errors 
+## Nextcloud - NotFoundException
 
 Errors were building in my `Logs`. I migrated my `Users` to a Nextcloud AIO instance and subsequently deleted the export. Logs were being spammed due to a missing file. This happens when a file is removed outside of the Nextcloud UI and the DB is not informed of the change. 
 
