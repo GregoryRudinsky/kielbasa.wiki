@@ -1,6 +1,6 @@
-# My menu
+# Kielbasa
 * [Home][home]
-* [Technical documentation][techdocs]
+* [One][one]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
