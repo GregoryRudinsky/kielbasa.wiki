@@ -3,6 +3,6 @@
 * [One][One]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[home]: https://github.com/GregoryRudinsky/kielbasa/wiki
+[One]: https://github.com/GregoryRudinsky/kielbasa/wiki/one
 [usermanual]: https://github.com/myproject/wiki/User-manual
